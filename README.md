@@ -68,7 +68,7 @@ The analysis mainly focuses on delivered orders. Since the dataset covers a limi
 
 ## Project Files
 
-- Customer Retention Analysis.sql – Contains all 33 SQL queries.
+- customer_retention_analysis.sql – Contains all 33 SQL queries.
 - README.md – Contains the project overview and findings.
 
 ## Conclusion
